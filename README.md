@@ -69,8 +69,8 @@
 # 🟡 Minhas contribuições:
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/n1kDev/n1kDev/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/n1kDev/n1kDev/output/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/n1kDev/n1kDev/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/n1kDev/n1kDev/output/pacman-contribution-graph.svg">
   <img alt="Pac-Man comendo o gráfico de contribuições do n1kDev" src="https://raw.githubusercontent.com/n1kDev/n1kDev/output/pacman-contribution-graph.svg">
 </picture>
 
